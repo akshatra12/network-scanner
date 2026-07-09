@@ -1,0 +1,13 @@
+# Network Scanner - Phase 1 Dependencies
+# All Phase 1 functionality uses Python's standard library only.
+# No external packages are required for Phase 1.
+#
+# Phase 2 will add:
+#   pytest>=7.0.0
+#   colorama>=0.4.6
+#
+# Phase 3 will add:
+#   flask>=3.0.0
+#   rich>=13.0.0
+
+# No dependencies for Phase 1 (uses stdlib only: socket, threading, time, unittest)
