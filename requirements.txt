@@ -1,13 +1,11 @@
-# Network Scanner - Phase 1 Dependencies
-# All Phase 1 functionality uses Python's standard library only.
-# No external packages are required for Phase 1.
-#
-# Phase 2 will add:
-#   pytest>=7.0.0
-#   colorama>=0.4.6
-#
-# Phase 3 will add:
-#   flask>=3.0.0
-#   rich>=13.0.0
+# Network Scanner / ReconX Dependencies
 
-# No dependencies for Phase 1 (uses stdlib only: socket, threading, time, unittest)
+# Phase 1 dependencies
+# (None required, stdlib only)
+
+# Phase 2 dependencies
+requests>=2.31.0
+dnspython>=2.6.0
+PySocks>=1.7.1
+colorama>=0.4.6
+pytest>=8.0.0

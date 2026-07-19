@@ -1,0 +1,10 @@
+{
+  "timeout": 2.0,
+  "banner_timeout": 3.0,
+  "threads": 50,
+  "output_dir": "reports",
+  "log_dir": "logs",
+  "user_agent": "ReconX/2.0 (educational scanner)",
+  "retry_count": 2,
+  "follow_redirects": true
+}
