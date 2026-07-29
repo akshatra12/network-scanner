@@ -24,9 +24,13 @@ Bugs Fixed
 from dataclasses import dataclass, field
 from typing import List, Optional
 
+# pyrefly: ignore [missing-import]
 import dns.name
+# pyrefly: ignore [missing-import]
 import dns.resolver
+# pyrefly: ignore [missing-import]
 import dns.exception
+# pyrefly: ignore [missing-import]
 import dns.reversename
 
 from recon.config import AppConfig

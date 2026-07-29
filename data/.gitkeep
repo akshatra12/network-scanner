@@ -1,0 +1,3 @@
+# This directory holds the ReconX SQLite database (reconx.db).
+# The file is created automatically on first run.
+# Do NOT commit reconx.db — it is listed in .gitignore.

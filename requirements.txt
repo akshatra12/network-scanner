@@ -1,11 +1,14 @@
-# Network Scanner / ReconX Dependencies
+# ReconX Dependencies
+# For package installation, prefer: pip install -e ".[dev]" (pyproject.toml)
+# This file is kept for compatibility with simple pip install -r usage.
 
-# Phase 1 dependencies
-# (None required, stdlib only)
-
-# Phase 2 dependencies
+# ── Runtime (Phase 1/2/3) ─────────────────────────────────────────────────────
 requests>=2.31.0
 dnspython>=2.6.0
 PySocks>=1.7.1
 colorama>=0.4.6
+
+# ── Development / Testing (Phase 3) ──────────────────────────────────────────
 pytest>=8.0.0
+pytest-cov>=5.0.0
+ruff>=0.4.0
