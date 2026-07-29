@@ -46,3 +46,15 @@ desktop.ini
 *.env
 .env
 secrets.json
+
+# SQLite database
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Reports (generated)
+reports/
+
+# HTML coverage
+htmlcov/
+.coverage
