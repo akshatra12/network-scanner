@@ -58,3 +58,7 @@ reports/
 # HTML coverage
 htmlcov/
 .coverage
+
+# Node modules
+node_modules/
+
